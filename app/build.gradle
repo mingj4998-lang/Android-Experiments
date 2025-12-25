@@ -1,0 +1,59 @@
+plugins {
+    alias(libs.plugins.android.application)
+}
+
+android {
+    namespace 'com.example.myapplication20250917'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.example.myapplication20250917"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+    buildFeatures {
+        viewBinding true
+    }
+}
+
+dependencies {
+
+    implementation 'org.bouncycastle:bcprov-jdk15to18:1.72'
+    implementation 'cn.hutool:hutool-all:5.8.18'
+    implementation 'com.github.bumptech.glide:glide:4.16.0'//Glide
+    implementation 'com.squareup.okhttp3:okhttp:3.14.9'//OkHttp
+    implementation("com.google.code.gson:gson:2.10.1")//Gson
+
+    // ExoPlayer 核心
+    implementation "androidx.media3:media3-exoplayer:1.2.1"
+    // OkHttp 扩展库 (连接 ExoPlayer 和 OkHttp 的桥梁)
+    implementation "androidx.media3:media3-datasource-okhttp:1.2.1"
+    implementation "androidx.media3:media3-ui:1.2.1"//UI控件PlayView
+
+
+
+    implementation libs.appcompat
+    implementation libs.material
+    implementation libs.activity
+    implementation libs.constraintlayout
+    implementation libs.navigation.fragment
+    implementation libs.navigation.ui
+    testImplementation libs.junit
+    androidTestImplementation libs.ext.junit
+    androidTestImplementation libs.espresso.core
+}

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    tools:context=".exp_3.ServiceActivity" >
+
+    <TextView
+        android:id="@+id/servicetv1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="不为谁而作的歌"
+        android:textSize="30sp" />
+
+    <TextView
+        android:id="@+id/servicetv2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="行走的鱼"
+        android:textSize="30sp" />
+
+    <Button
+        android:id="@+id/mbutton1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="播放"
+        android:textSize="30sp" />
+
+    <Button
+        android:id="@+id/mbutton2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="停止"
+        android:textSize="30sp" />
+
+    <Button
+        android:id="@+id/mbutton3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="绑定"
+        android:textSize="30sp" />
+
+    <Button
+        android:id="@+id/mbutton4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="解绑"
+        android:textSize="30sp" />
+
+</LinearLayout>
